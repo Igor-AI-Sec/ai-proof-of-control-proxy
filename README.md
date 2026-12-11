@@ -101,3 +101,7 @@ python -m unittest discover -s tests -v
 ```
 
 The demo works in a temporary directory and leaves no log or key behind. The tests use temporary directories and throwaway keys only.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
